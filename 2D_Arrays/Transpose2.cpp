@@ -15,5 +15,6 @@ int main(){
         for(int j=0;j<a;j++){
             cout<<res[i][j]<<" ";
         }
+        cout<<endl;
     }
 }
